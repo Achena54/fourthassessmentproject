@@ -24,26 +24,25 @@
     <header>
         <!--------------------------- Navbar------------------------------ -->
         <nav class="navbar navbar-expand-lg">
-            <div class="container">
+            <div class="container-fluid">
 
                 <!--------------------------- Logo--------------------------- -->
                 <div>
                     <a class="navbar-brand" href="#">
-                        <figure>
+                        <figure class="nav_logo">
                             <img src="./images/navlogo.png" alt="Logo" class="logo">
                         </figure>
 
+
                     </a>
                 </div>
-
-
-
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <button class="navbar-toggler toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarContent">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
                 <!------------------------ nav items -------------------------- -->
-                <div class="collapse navbar-collapse justify-content-end" id="navbarContent">
+                <div class="collapse navbar-collapse justify-content-end nav_links" id="navbarContent">
                     <ul class="navbar-nav align-items-lg-center gap-lg-3">
 
                         <li class="nav-item nav_item">
@@ -58,19 +57,18 @@
                             <a class="nav-link hovering " href="#">About Us</a>
                         </li>
 
-                        <li class="nav-item">
-                            <button class="contact-btn">Contact Us</button>
-                        </li>
-
                     </ul>
                 </div>
+
+                <button class="contact-btn">Contact Us</button>
+
 
             </div>
         </nav>
     </header>
     <main>
         <!-- ----------------------------banner ------------------------  -->
-        <section class=" banner">
+        <section class=" banner ">
             <div class="container">
 
                 <div class="hero text-center">
@@ -93,8 +91,8 @@
                         </button>
                     </div>
 
-                    <figure class="">
-                        <img src="./images/bannerimg.png" class="hero-img" alt="banner">
+                    <figure class="banner_img">
+                        <img src="./images/bannerimg.gif" class="hero-img" alt="banner">
 
                     </figure>
                 </div>
@@ -158,22 +156,26 @@
                 <div class="row g-4 mt-4">
 
                     <div class="col-12 col-sm-6 col-lg-3">
-                        <div class="card border-0 h-100">
-                            <img src="./images/cardimg1.png" class="img-fluid rounded" alt="houseimg3">
+                        <div class="card border-0 ">
+                            <figure class="card_size">
+                                <img src="./images/cardimg1.png" class="img-fluid rounded" alt="houseimg3">
+                            </figure>
+
 
                         </div>
                     </div>
 
                     <div class="col-12 col-sm-6 col-lg-3">
-                        <div class="card border-0 h-100 bg-light p-4 rounded">
-                            <h3>Lorem Ipsum Is</h3>
-                            <p class="text-muted mt-3">
+                        <div class="card border-0 bg-light p-4 rounded card_size">
+                            <h3 class="card_title">Lorem Ipsum Is</h3>
+                            <p class="text-muted card_text mt-3">
                                 Lorem Ipsum is simply dummy text of the printing and typesetting industry.
                                 Lorem Ipsum has been the industry's standard dummy text
                             </p>
 
-                            <div class="mt-auto pt-5">
-                                <a href="#" class="text-dark text-decoration-none">
+                            <div class=" mt-auto pt-5">
+                                
+                                <a href="#" class="text-dark text-decoration-none hovering">
                                     Contact Us <span><i class="fa-solid fa-arrow-right"></i></span>
                                 </a>
                             </div>
@@ -181,41 +183,42 @@
                     </div>
 
                     <div class="col-12 col-sm-6 col-lg-3">
-                        <div class="card border-0 h-100">
-                            <img src="./images/cardimg2.png" class="img-fluid rounded" alt="houseimg4">
+                        <div class="card border-0 ">
+                            <figure class="card_size">
+                                <img src="./images/cardimg2.png" class="img-fluid rounded" alt="houseimg4">
+                            </figure>
+
 
                         </div>
                     </div>
 
                     <div class="col-12 col-sm-6 col-lg-3">
-                        <div class="card border-0 h-100 text-white p-4 rounded" style="background-color:#9b5fa8;">
-                            <h3>Lorem Ipsum Is</h3>
-                            <p class="mt-3">
+                        <div class="card border-0 card_size text-white p-4 rounded" style="background-color:#9b5fa8;">
+                            <h3 class="card_title">Lorem Ipsum Is</h3>
+                            <p class="mt-3 card_text">
                                 Lorem Ipsum is simply dummy text of the printing and typesetting industry.
                                 Lorem Ipsum has been the
                             </p>
 
                             <div class="mt-auto pt-5">
-                                <a href="#" class="text-white text-decoration-none">
+                                <a href="#" class="text-white text-decoration-none black_hovering">
                                     Contact Us →
                                 </a>
                             </div>
                         </div>
                     </div>
 
-                </div>
 
-                <div class="row g-4 mt-1">
                     <div class="col-12 col-sm-6 col-lg-3">
-                        <div class="card border-0 h-100 text-white p-4 rounded" style="background-color:#9b5fa8;">
-                            <h3>Lorem Ipsum Is</h3>
-                            <p class="mt-3">
+                        <div class="card border-0 card_size text-white p-4 rounded" style="background-color:#9b5fa8;">
+                            <h3 class="card_title">Lorem Ipsum Is</h3>
+                            <p class="mt-3 card_text">
                                 Lorem Ipsum is simply dummy text of the printing and typesetting industry.
                                 Lorem Ipsum has been the
                             </p>
 
                             <div class="mt-auto pt-5">
-                                <a href="#" class="text-white text-decoration-none">
+                                <a href="#" class="text-white text-decoration-none black_hovering">
                                     Contact Us →
                                 </a>
                             </div>
@@ -223,22 +226,25 @@
                     </div>
 
                     <div class="col-12 col-sm-6 col-lg-3">
-                        <div class="card border-0 h-100">
-                            <img src="./images/cardimg3.png" class="img-fluid rounded" alt="houseimg5">
+                        <div class="card border-0 ">
+                            <figure class="card_size">
+                                <img src="./images/cardimg3.png" class="img-fluid rounded" alt="houseimg5">
+                            </figure>
+
 
                         </div>
                     </div>
 
                     <div class="col-12 col-sm-6 col-lg-3">
-                        <div class="card border-0 h-100 bg-light p-4 rounded">
-                            <h3>Lorem Ipsum Is</h3>
-                            <p class="text-muted mt-3">
+                        <div class="card border-0 card_size bg-light p-4 rounded">
+                            <h3 class="card_title">Lorem Ipsum Is</h3>
+                            <p class="text-muted mt-3 card_text">
                                 Lorem Ipsum is simply dummy text of the printing and typesetting industry.
                                 Lorem Ipsum has been the industry's standard dummy text
                             </p>
 
                             <div class="mt-auto pt-5">
-                                <a href="#" class="text-dark text-decoration-none">
+                                <a href="#" class="text-dark text-decoration-none hovering">
                                     Contact Us →
                                 </a>
                             </div>
@@ -247,9 +253,11 @@
 
 
                     <div class="col-12 col-sm-6 col-lg-3">
-                        <div class="card border-0 h-100">
+                        <div class="card border-0">
+                            <figure class="card_size">
+                                <img src="./images/cardimg4.png" class="img-fluid rounded" alt="houseimg6">
+                            </figure>
 
-                            <img src="./images/cardimg4.png" class="img-fluid rounded" alt="houseimg6">
 
                         </div>
                     </div>
@@ -257,28 +265,109 @@
                 </div>
             </div>
         </section>
-        <!-- ------------------------ touch --------------------------- -->
-        <!-- <section class="touch py-5">
-            <div class="container">
-                <div class="d-flex justify-content-between">
-                    <h4>get in touch with us</h4>
-                    <p>
-                        <button class="primary-btn position-absolute">Contact Us
+        <!-- ------------------------------- testimonial -------------------------- -->
+        <section class="testimonial-section py-5">
 
+            <div class="container text-center">
+
+                <div class="testimonial-badge mb-3">
+                    Testimonials
+                </div>
+
+                <h1 class="testimonial-title mb-5">
+                    What people say about Us
+                </h1>
+
+                <div class="position-relative">
+
+
+                    <div class="swiper-button-prev custom-prev"></div>
+
+
+                    <div class="swiper testimonialSlider">
+
+                        <div class="swiper-wrapper">
+
+                            <div class="swiper-slide">
+                                <img src="./images/testiimg1.png">
+                            </div>
+
+                            <div class="swiper-slide">
+                                <img src="./images/testiimg2.png">
+                            </div>
+
+                            <div class="swiper-slide">
+                                <img src="./images/testiimg3.png">
+                            </div>
+
+                            <div class="swiper-slide">
+                                <img src="./images/testiimg4.png">
+                            </div>
+
+                            <div class="swiper-slide">
+                                <img src="./images/testiimg5.png">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="swiper-button-next custom-next"></div>
+
+                </div>
+
+
+                <div class="testimonial-content mt-5">
+
+                    <p class="testimonial-text">
+                        I was planning on doing a DIY project at home since i had more time now adays and didn't want
+                        people visiting my home for health concerns. C-Line experts ordered the materials, walked my
+                        step by step on what to do. whenever i got stuck, i just did the Quick call and an expert helped
+                        me solve that issue in minutes! I saved $2400 on my project and learned a new skill!
+                    </p>
+
+                    <h6 class="testimonial-name mt-4">
+                        Rita Brown
+                    </h6>
+
+                    <p class="testimonial-role">
+                        VP Marketing at Bowl
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ------------------------ touch --------------------------- -->
+        <section class="touch py-5">
+            <div class="container">
+                <div
+                    class="d-flex flex-column flex-md-row justify-content-between align-items-center text-center text-md-start">
+
+                    <h4 class="text-capitalize touch_title me-md-auto text-white mb-3 mb-md-0">
+                        get in touch with us
+                    </h4>
+
+                    <p class="mb-0">
+                        <button class="primary-btn touch_btn">
+                            Contact Us
                         </button>
                     </p>
 
                 </div>
             </div>
-        </section> -->
+        </section>
     </main>
     <!-- ----------------------- footer ------------------------ -->
     <footer>
         <section class="footer py-5">
             <div class="container border-bottom pb-5">
-                <div class="row g-4">
+                <div class="row g-4 footer_content">
 
-                    <!-- Logo -->
+
                     <div class="col-12 col-md-6 col-lg-3">
                         <div>
                             <a class="navbar-brand" href="#">
@@ -289,7 +378,9 @@
 
 
                     <div class="col-6 col-md-6 col-lg-3">
-                        <p class="text-white text-capitalize footer_items">quick links</p>
+                        <p class="text-white text-capitalize footer_items links_font border-bottom pb-2 d-inline-block">quick links
+                         </p>
+                            
                         <ul class="list-unstyled">
                             <li><a href="#" class="text-white mb-2 hovering footer_items d-block">Philosophy</a></li>
                             <li><a href="#" class="text-white mb-2 hovering footer_items d-block">Asset Classes</a></li>
@@ -300,7 +391,9 @@
 
 
                     <div class="col-6 col-md-6 col-lg-3">
-                        <p class="text-white footer_items">Additional links</p>
+                        <p class="text-white footer_items links_font border-bottom pb-2 d-inline-block">Additional links
+                        </p>
+
                         <ul class="list-unstyled">
                             <li><a href="#" class="text-white mb-2 hovering footer_items d-block">Terms of Use</a></li>
                             <li><a href="#" class="text-white mb-2 hovering footer_items d-block">Privacy Policy</a>
@@ -312,20 +405,24 @@
 
 
                     <div class="col-12 col-md-6 col-lg-3">
-                        <p class="text-white text-capitalize footer_items">subscribe our newsletter</p>
+                        <p class="text-white text-capitalize footer_items links_font border-bottom pb-2 d-inline-block">
+                            subscribe
+                            our newsletter</p>
 
-                        <form class="mb-2 d-flex">
-                            <input type="email" id="mail" class="mail w-100 pe-5" placeholder="Enter Your Email">
-                            <i
-                                class="fa-brands fa-telegram telegram"></i>
+                        <form class="mb-2 d-flex newsletter_box">
+                            <input type="email" id="mail" class="mail w-100 pe-5" placeholder="Enter Your Email"
+                                required>
+                            <i class="fa-brands fa-telegram telegram"></i>
                         </form>
 
+
                         <ul class="d-flex list-unstyled pt-2 flex-wrap">
-                            <li><i class="fa-brands fa-x-twitter text-black me-3 footer_icon"></i></li>
-                            <li><a href="#"><i class="fa-brands fa-instagram text-black me-3 footer_icon"></i></a></li>
-                            <li><a href="#"><i class="fa-brands fa-linkedin-in text-black me-3 footer_icon"></i></a>
-                            </li>
-                            <li><a href="#"><i class="fa-brands fa-facebook-f text-black me-3 footer_icon"></i></a></li>
+                            <div class="social-icons">
+                                <a href="#"><i class="fa-brands fa-x-twitter hovering"></i></a>
+                                <a href="#"><i class="fa-brands fa-instagram hovering"></i></a>
+                                <a href="#"><i class="fa-brands fa-linkedin-in hovering"></i></a>
+                                <a href="#"><i class="fa-brands fa-facebook-f hovering"></i></a>
+                            </div>
                         </ul>
                     </div>
 
